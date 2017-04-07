@@ -8,6 +8,6 @@ The Display class is responsible for creating and updating the visual representa
 *     public void redraw()
     * Reads in new data from the Map and updates the display based on the new depth values.
     * The greater the depth of a Node is, the darker it should be colored.
-*     public Node colorValue(Double value, Double min, Double max)
+*     public int colorValue(Double value, Double min, Double max)
     * Just like the greenValue() code we wrote as an assignment.
     * Could possibly make the min and max value for elevation and depth ivars of Map.
